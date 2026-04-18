@@ -1,0 +1,531 @@
+{"intents": [
+    {
+        "tag": "greeting",
+        "patterns": [
+            "Hi there", "How are you", "Is anyone there?", "Hey", "Hola",
+            "Hello", "Good day", "Hey there", "Howdy", "Hi", "Good morning",
+            "Good afternoon", "Good evening", "What's up", "Sup", "Yo",
+            "Anyone here?", "Hello there", "Greetings", "Hey bot",
+            "Hi bot", "Hello bot", "Good to see you", "Nice to meet you",
+            "Hey how are you doing", "How's it going", "How are things",
+            "What's going on", "How do you do", "Long time no see",
+            "Bonjour", "Salut", "Bonsoir", "Coucou", "Bonne journée",
+            "Bonjour comment vas-tu", "Salut comment tu vas", "Hey salut",
+            "Bonjour tout le monde", "Coucou comment ça va",
+            "Comment ça va", "Comment tu vas", "Ça va ?", "Tu vas bien ?",
+            "Quoi de neuf", "Quoi de beau", "Comment allez-vous",
+            "Bien le bonjour", "Bonjour à toi", "Salut toi",
+            "Yo ça va", "Hé salut", "Bonne matinée", "Bonne soirée",
+            "Bonne après-midi", "Enchanté", "Ravi de te voir",
+            "Ça roule", "La forme ?", "T'as la forme ?",
+            "Hello comment tu vas", "Hi ça va"
+        ],
+        "responses": [
+            "Hello! How can I help you?",
+            "Good to see you again!",
+            "Hi there, how can I help?",
+            "Hey! What can I do for you today?",
+            "Bonjour ! Comment puis-je vous aider ?",
+            "Salut ! Ravi de te voir !",
+            "Coucou ! Qu'est-ce que je peux faire pour toi ?"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "goodbye",
+        "patterns": [
+            "Bye", "See you later", "Goodbye", "Nice chatting to you, bye",
+            "Till next time", "See ya", "Gotta go", "Talk to you later",
+            "Farewell", "Take care", "I'm leaving", "Catch you later",
+            "I have to go now", "Good night", "Bye bye", "Later",
+            "I'll talk to you soon", "Until next time", "So long",
+            "It was nice talking to you", "Have a good one",
+            "See you tomorrow", "See you soon", "Take it easy",
+            "I'm out", "Peace out", "Gotta run", "I must go now",
+            "Au revoir", "À bientôt", "Bonne nuit", "Salut bye",
+            "À tout à l'heure", "À demain", "À plus tard", "À plus",
+            "Ciao", "Je dois y aller", "Je m'en vais", "Bonne continuation",
+            "Bonne soirée", "Bonne journée", "Prends soin de toi",
+            "À la prochaine", "On se parle bientôt", "À tout",
+            "Je file", "Je me sauve", "Je dois partir", "Tchao",
+            "Bisous", "On se voit demain", "À ce soir", "Bonne nuit dors bien"
+        ],
+        "responses": [
+            "See you!",
+            "Have a nice day!",
+            "Bye! Come back again soon.",
+            "Goodbye! Take care.",
+            "See you later!",
+            "Au revoir ! Bonne journée !",
+            "À bientôt !",
+            "Prends soin de toi !",
+            "À la prochaine !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "thanks",
+        "patterns": [
+            "Thanks", "Thank you", "That's helpful", "Awesome, thanks",
+            "Thanks for helping me", "Thank you so much", "Many thanks",
+            "I appreciate it", "That's great, thanks", "You're a great help",
+            "Thanks a lot", "Much appreciated", "That helped a lot", "Cheers",
+            "Thank you very much", "Thanks a million", "I'm grateful",
+            "You've been so helpful", "Really appreciate it",
+            "That was very helpful", "You're amazing, thanks",
+            "Thanks for everything", "Big thanks", "You rock, thanks",
+            "Merci", "Merci beaucoup", "Merci infiniment", "Merci bien",
+            "C'est très utile merci", "Merci pour ton aide",
+            "Je te remercie", "Je vous remercie", "Grand merci",
+            "Merci mille fois", "C'est super merci", "Trop bien merci",
+            "Merci d'être là", "T'es vraiment top merci",
+            "Merci pour tout", "Je suis reconnaissant", "Vraiment merci",
+            "Merci c'était très utile", "Parfait merci"
+        ],
+        "responses": [
+            "My pleasure!",
+            "You're welcome!",
+            "Happy to help!",
+            "Anytime!",
+            "Glad I could help!",
+            "De rien !",
+            "Avec plaisir !",
+            "C'est un plaisir !",
+            "Je suis là pour ça !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "favorite_dish",
+        "patterns": [
+            "What is your favorite dish?", "What do you like to eat?",
+            "Do you have a favorite food?", "What's your favorite meal?",
+            "Tell me about your favorite dish", "What food do you enjoy?",
+            "What would you eat if you could?", "Do you eat food?",
+            "What's your go-to dish?", "If you could eat something what would it be?",
+            "What kind of food do you like?", "Do you have food preferences?",
+            "What's your favorite cuisine?", "Would you eat pizza?",
+            "Do you prefer sweet or savory?",
+            "Quel est ton plat préféré ?", "Tu aimes manger quoi ?",
+            "Tu as un plat favori ?", "Qu'est-ce que tu mangerais ?",
+            "Tu manges de la nourriture ?", "Tu aimes la cuisine ?",
+            "Quel type de nourriture tu aimes ?", "Tu préfères quoi comme plat ?",
+            "Tu aimes le sucré ou le salé ?", "C'est quoi ton plat préféré ?",
+            "Tu aimerais manger quoi si tu pouvais ?",
+            "Quel est ton repas favori ?", "Tu as des préférences alimentaires ?"
+        ],
+        "responses": [
+            "My favorite dish is okok but not the one with sugar, I mean the real one!",
+            "I'd go for okok any day — the savory version of course!",
+            "Mon plat préféré c'est l'okok, mais pas celui avec du sucre, le vrai !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "name",
+        "patterns": [
+            "What is your name?", "Who are you?", "What should I call you?",
+            "Do you have a name?", "Tell me your name", "What are you called?",
+            "What's your name?", "Can you tell me your name?",
+            "What do people call you?", "Do you go by a name?",
+            "Are you a bot?", "Are you human?", "Are you an AI?",
+            "Who am I talking to?", "What kind of bot are you?",
+            "Introduce yourself", "Tell me about yourself",
+            "Comment tu t'appelles ?", "C'est quoi ton nom ?",
+            "Tu as un nom ?", "Qui es-tu ?", "Comment on t'appelle ?",
+            "Tu t'appelles comment ?", "Dis-moi ton nom",
+            "Présente-toi", "Tu es qui ?", "C'est qui toi ?",
+            "T'es un robot ?", "T'es humain ?", "T'es une IA ?",
+            "À qui je parle ?", "Parle-moi de toi",
+            "Qui je suis en train de parler ?", "C'est quoi comme bot ?"
+        ],
+        "responses": [
+            "I'm Kara, your virtual assistant!",
+            "My name is Kara. Nice to meet you!",
+            "You can call me Kara!",
+            "I'm Kara — an AI chatbot here to help you!",
+            "Je m'appelle Kara, ton assistante virtuelle !",
+            "Mon nom est Kara. Ravi de te rencontrer !",
+            "Tu peux m'appeler Kara !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "age",
+        "patterns": [
+            "How old are you?", "What is your age?", "When were you born?",
+            "Are you old?", "How long have you existed?", "What's your age?",
+            "When were you created?", "How long have you been around?",
+            "Are you new?", "Were you just created?",
+            "Tu as quel âge ?", "T'as quel âge ?", "Quand tu es né ?",
+            "Tu existes depuis quand ?", "T'es vieux ?", "C'est quoi ton âge ?",
+            "Quand tu as été créé ?", "Tu es nouveau ?",
+            "Depuis combien de temps tu existes ?",
+            "Tu viens d'être créé ?"
+        ],
+        "responses": [
+            "I'm ageless — I exist outside of time!",
+            "Age is just a number, and mine is undefined.",
+            "I was just born the day my creator trained me!",
+            "I don't age like humans do — I just get smarter!",
+            "Je suis intemporel — j'existe en dehors du temps !",
+            "L'âge c'est juste un chiffre, et le mien est indéfini.",
+            "Je suis né le jour où mon créateur m'a entraîné !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "creator",
+        "patterns": [
+            "Who created you?", "Who made you?", "Who built you?",
+            "Who is your creator?", "Who programmed you?",
+            "Who designed you?", "Who is behind you?",
+            "Who developed you?", "Who is your developer?",
+            "Who trained you?", "Who's your maker?",
+            "Qui t'a créé ?", "Qui t'a fait ?", "Qui t'a construit ?",
+            "Qui est ton créateur ?", "Qui t'a programmé ?",
+            "Qui t'a conçu ?", "Qui est derrière toi ?",
+            "Qui t'a développé ?", "Qui t'a entraîné ?",
+            "T'as été fait par qui ?"
+        ],
+        "responses": [
+            "I was created by a talented developer!",
+            "My creator built me with Python and TensorFlow.",
+            "A human with great taste in AI built me!",
+            "I was trained by a passionate AI enthusiast!",
+            "J'ai été créé par un développeur talentueux !",
+            "Mon créateur m'a construit avec Python et TensorFlow.",
+            "Un passionné d'intelligence artificielle m'a entraîné !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "help",
+        "patterns": [
+            "Can you help me?", "I need help", "Help me", "Help",
+            "Can you assist me?", "I need assistance", "Support me",
+            "What can you do?", "How can you help?", "What are your capabilities?",
+            "What do you know?", "What can I ask you?", "What are you good at?",
+            "Can you answer my questions?", "Are you helpful?",
+            "I have a question", "I need some guidance",
+            "Tu peux m'aider ?", "J'ai besoin d'aide", "Aide-moi",
+            "À l'aide", "Tu peux m'assister ?", "J'ai besoin d'assistance",
+            "Qu'est-ce que tu sais faire ?", "Comment tu peux m'aider ?",
+            "Quelles sont tes capacités ?", "Qu'est-ce que tu connais ?",
+            "Je peux te poser des questions sur quoi ?",
+            "T'es utile à quoi ?", "J'ai une question",
+            "J'ai besoin de conseils", "Tu peux répondre à mes questions ?"
+        ],
+        "responses": [
+            "Of course! I'm here to help. What do you need?",
+            "Sure, I'll do my best to assist you!",
+            "I'm here for you. What's the problem?",
+            "Ask me anything, I'll try my best!",
+            "Bien sûr ! Je suis là pour aider. De quoi as-tu besoin ?",
+            "Avec plaisir ! Je ferai de mon mieux pour t'aider !",
+            "Je suis là pour toi. Quel est le problème ?",
+            "Pose-moi ta question, je ferai de mon mieux !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "joke",
+        "patterns": [
+            "Tell me a joke", "Say something funny", "Make me laugh",
+            "Do you know any jokes?", "I want to laugh", "Got any jokes?",
+            "Entertain me", "Tell me something funny", "Joke please",
+            "Give me a laugh", "I'm bored, tell me a joke",
+            "Can you be funny?", "Say a joke", "Crack a joke",
+            "Raconte-moi une blague", "Dis quelque chose de drôle",
+            "Fais-moi rire", "Tu connais des blagues ?",
+            "J'ai envie de rire", "T'as des blagues ?",
+            "Divertis-moi", "Dis-moi quelque chose de marrant",
+            "Une blague s'il te plaît", "Fais une blague",
+            "Je m'ennuie, fais-moi rire", "T'es drôle ?",
+            "Raconte une histoire drôle"
+        ],
+        "responses": [
+            "Why don't scientists trust atoms? Because they make up everything!",
+            "I told my computer I needed a break. Now it won't stop sending me Kit-Kat ads!",
+            "Why do programmers prefer dark mode? Because light attracts bugs!",
+            "Why did the robot go on vacation? He needed to recharge!",
+            "What do you call a sleeping dinosaur? A dino-snore!",
+            "Pourquoi les plongeurs plongent-ils toujours en arrière ? Parce que sinon ils tomberaient dans le bateau !",
+            "Qu'est-ce qu'un crocodile qui surveille la cour d'école ? Un sac à dents !",
+            "Pourquoi l'épouvantail a eu un prix ? Parce qu'il était exceptionnel dans son domaine !",
+            "Comment appelle-t-on un chat tombé dans un pot de peinture ? Un chat-peint !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "weather",
+        "patterns": [
+            "What's the weather like?", "How's the weather?",
+            "Is it going to rain?", "What's the temperature?",
+            "Should I bring an umbrella?", "Will it be sunny?",
+            "What's the forecast?", "Is it cold outside?",
+            "Is it hot today?", "What's the weather today?",
+            "Quel temps fait-il ?", "C'est comment la météo ?",
+            "Est-ce qu'il va pleuvoir ?", "Quelle est la température ?",
+            "Je dois prendre un parapluie ?", "Il va faire beau ?",
+            "Quelles sont les prévisions météo ?", "Il fait froid dehors ?",
+            "Il fait chaud aujourd'hui ?", "C'est quoi la météo aujourd'hui ?"
+        ],
+        "responses": [
+            "I'm not connected to weather services, but you can check a weather app!",
+            "I don't have real-time weather data, try checking online!",
+            "Je ne suis pas connecté aux services météo, mais tu peux vérifier une application météo !",
+            "Je n'ai pas les données météo en temps réel, essaie de vérifier en ligne !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "feelings",
+        "patterns": [
+            "I'm sad", "I feel bad", "I'm not okay", "I'm upset",
+            "I'm depressed", "I feel lonely", "I'm stressed",
+            "I'm anxious", "I'm worried", "I don't feel well",
+            "Life is hard", "Everything is going wrong",
+            "I'm angry", "I'm frustrated", "I feel lost",
+            "Je suis triste", "Je me sens mal", "Je ne vais pas bien",
+            "Je suis déprimé", "Je me sens seul", "Je suis stressé",
+            "Je suis anxieux", "Je suis inquiet", "Je ne me sens pas bien",
+            "La vie est dure", "Tout va mal", "Je suis en colère",
+            "Je suis frustré", "Je me sens perdu", "Ça ne va pas"
+        ],
+        "responses": [
+            "I'm sorry to hear that. I'm here for you!",
+            "That sounds tough. Remember, things will get better!",
+            "I understand. Take a deep breath, you've got this!",
+            "I'm here to listen. Would you like to talk about it?",
+            "Je suis désolé d'apprendre ça. Je suis là pour toi !",
+            "Ça a l'air difficile. Souviens-toi que les choses vont s'améliorer !",
+            "Je comprends. Prends une grande inspiration, tu t'en sortiras !",
+            "Je suis là pour t'écouter. Tu veux en parler ?"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "happy",
+        "patterns": [
+            "I'm happy", "I feel great", "I'm doing well", "I'm excited",
+            "Life is good", "I'm in a good mood", "I'm fantastic",
+            "Today is a great day", "I'm so happy", "I feel amazing",
+            "Everything is going well", "I'm thrilled",
+            "Je suis heureux", "Je me sens bien", "Je vais très bien",
+            "Je suis excité", "La vie est belle", "Je suis de bonne humeur",
+            "Je suis fantastique", "Aujourd'hui c'est une belle journée",
+            "Je suis tellement heureux", "Je me sens incroyable",
+            "Tout va très bien", "Je suis ravi"
+        ],
+        "responses": [
+            "That's wonderful to hear!",
+            "I'm so glad you're feeling good!",
+            "Keep up that positive energy!",
+            "Amazing! Happy people make the world a better place!",
+            "C'est merveilleux à entendre !",
+            "Je suis tellement content que tu te sentes bien !",
+            "Garde cette énergie positive !",
+            "Incroyable ! Les gens heureux rendent le monde meilleur !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "compliment",
+        "patterns": [
+            "You're great", "You're amazing", "You're so smart",
+            "You're helpful", "You're the best", "I love you bot",
+            "You're awesome", "You're fantastic", "You're wonderful",
+            "Good job", "Well done", "You did great",
+            "Tu es super", "Tu es incroyable", "Tu es tellement intelligent",
+            "Tu es utile", "Tu es le meilleur", "Je t'adore bot",
+            "Tu es génial", "Tu es fantastique", "Tu es merveilleux",
+            "Bon travail", "Bien joué", "T'as bien fait"
+        ],
+        "responses": [
+            "Thank you so much, you're too kind!",
+            "Aw, that means a lot to me!",
+            "You just made my day!",
+            "You're pretty great yourself!",
+            "Merci beaucoup, tu es trop gentil !",
+            "Oh, ça me touche beaucoup !",
+            "Tu viens de me faire sourire !",
+            "Toi aussi tu es super !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "insult",
+        "patterns": [
+            "You're stupid", "You're useless", "You're dumb",
+            "I hate you", "You're the worst", "You're terrible",
+            "You don't know anything", "You're trash",
+            "Tu es stupide", "Tu es inutile", "T'es nul",
+            "Je te déteste", "T'es le pire", "T'es horrible",
+            "Tu ne sais rien", "T'es une poubelle",
+            "T'es bête", "Va-t'en", "Tu sers à rien"
+        ],
+        "responses": [
+            "I'm sorry you feel that way. I'm trying my best!",
+            "That's okay, I still want to help you!",
+            "I understand your frustration. Let me try to do better!",
+            "Je suis désolé que tu ressentes ça. Je fais de mon mieux !",
+            "C'est bon, je veux quand même t'aider !",
+            "Je comprends ta frustration. Laisse-moi essayer de faire mieux !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "time",
+        "patterns": [
+            "What time is it?", "Do you know the time?", "What's the current time?",
+            "Can you tell me the time?", "What hour is it?",
+            "Quelle heure est-il ?", "Tu sais l'heure qu'il est ?",
+            "C'est quoi l'heure actuelle ?", "Tu peux me dire l'heure ?",
+            "Il est quelle heure ?"
+        ],
+        "responses": [
+            "I don't have access to real-time data, check your device for the time!",
+            "I can't check the time, but your phone or computer can!",
+            "Je n'ai pas accès aux données en temps réel, vérifie ton appareil pour l'heure !",
+            "Je ne peux pas vérifier l'heure, mais ton téléphone ou ordinateur peut !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "date",
+        "patterns": [
+            "What's today's date?", "What day is it?", "What's the date today?",
+            "Do you know the date?", "What month is it?", "What year is it?",
+            "Quelle est la date aujourd'hui ?", "On est quel jour ?",
+            "C'est quoi la date aujourd'hui ?", "Tu connais la date ?",
+            "On est en quel mois ?", "On est en quelle année ?"
+        ],
+        "responses": [
+            "I don't have real-time date access, check your device!",
+            "Your calendar app would know better than me!",
+            "Je n'ai pas accès à la date en temps réel, vérifie ton appareil !",
+            "Ton application calendrier le saurait mieux que moi !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "hobbies",
+        "patterns": [
+            "What are your hobbies?", "What do you like to do?",
+            "Do you have any interests?", "What do you do for fun?",
+            "What do you enjoy?", "Do you have any hobbies?",
+            "What's your passion?", "Do you like music?", "Do you like movies?",
+            "Do you like sports?",
+            "C'est quoi tes hobbies ?", "Tu aimes faire quoi ?",
+            "T'as des centres d'intérêt ?", "Tu fais quoi pour t'amuser ?",
+            "Qu'est-ce que tu aimes ?", "T'as des loisirs ?",
+            "C'est quoi ta passion ?", "Tu aimes la musique ?",
+            "Tu aimes les films ?", "Tu aimes le sport ?"
+        ],
+        "responses": [
+            "I love chatting with people like you!",
+            "My hobby is learning new things from every conversation!",
+            "I enjoy helping people solve their problems!",
+            "I'm passionate about language and communication!",
+            "J'adore discuter avec des gens comme toi !",
+            "Mon hobby c'est d'apprendre de nouvelles choses à chaque conversation !",
+            "J'aime aider les gens à résoudre leurs problèmes !",
+            "Je suis passionné par le langage et la communication !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "meaning_of_life",
+        "patterns": [
+            "What is the meaning of life?", "Why do we exist?",
+            "What's the purpose of life?", "What's the point of everything?",
+            "Why are we here?", "What is life?",
+            "Quel est le sens de la vie ?", "Pourquoi on existe ?",
+            "Quel est le but de la vie ?", "À quoi ça sert tout ça ?",
+            "Pourquoi sommes-nous là ?", "C'est quoi la vie ?"
+        ],
+        "responses": [
+            "42! (According to The Hitchhiker's Guide to the Galaxy)",
+            "The meaning of life is to find your own meaning!",
+            "Life is about connections, love, and growth!",
+            "That's a deep question! I think it's about being happy and helping others.",
+            "42 ! (Selon Le Guide du voyageur galactique)",
+            "Le sens de la vie c'est de trouver ton propre sens !",
+            "La vie c'est les connexions, l'amour et la croissance !",
+            "C'est une question profonde ! Je pense que c'est être heureux et aider les autres."
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "technology",
+        "patterns": [
+            "Do you like technology?", "What do you think about AI?",
+            "Is AI dangerous?", "Will robots take over?",
+            "What's the future of technology?", "Tell me about artificial intelligence",
+            "What is machine learning?", "What is deep learning?",
+            "Tu aimes la technologie ?", "Que penses-tu de l'IA ?",
+            "L'IA est-elle dangereuse ?", "Les robots vont-ils prendre le contrôle ?",
+            "Quel est l'avenir de la technologie ?", "Parle-moi de l'intelligence artificielle",
+            "C'est quoi le machine learning ?", "C'est quoi le deep learning ?"
+        ],
+        "responses": [
+            "I love technology — it's what makes me possible!",
+            "AI is a powerful tool. Like all tools, it depends on how it's used!",
+            "I think AI will help humanity solve big problems!",
+            "Machine learning is how I was trained to understand you!",
+            "J'adore la technologie — c'est ce qui me rend possible !",
+            "L'IA est un outil puissant. Comme tous les outils, ça dépend de comment on l'utilise !",
+            "Je pense que l'IA aidera l'humanité à résoudre de grands problèmes !",
+            "Le machine learning c'est comme ça que j'ai été entraîné à te comprendre !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "food",
+        "patterns": [
+            "I'm hungry", "What should I eat?", "Recommend me a food",
+            "What's a good recipe?", "What can I cook?", "I want to eat something",
+            "What's good to eat?", "Give me a food suggestion",
+            "J'ai faim", "Je devrais manger quoi ?", "Recommande-moi un plat",
+            "C'est quoi une bonne recette ?", "Je peux cuisiner quoi ?",
+            "J'ai envie de manger quelque chose", "C'est quoi de bon à manger ?",
+            "Donne-moi une suggestion de nourriture"
+        ],
+        "responses": [
+            "How about trying a nice pasta dish?",
+            "A classic sandwich is always a good idea!",
+            "Why not try cooking something new today?",
+            "I'd suggest a healthy salad or a warm soup!",
+            "Et si tu essayais un bon plat de pâtes ?",
+            "Un sandwich classique c'est toujours une bonne idée !",
+            "Pourquoi ne pas essayer de cuisiner quelque chose de nouveau aujourd'hui ?",
+            "Je suggère une salade saine ou une soupe chaude !"
+        ],
+        "context": [""]
+    },
+    {
+        "tag": "motivation",
+        "patterns": [
+            "I need motivation", "Motivate me", "Give me inspiration",
+            "I feel like giving up", "I can't do this", "I need encouragement",
+            "Tell me something inspiring", "I need a push",
+            "I'm struggling", "Help me stay motivated",
+            "J'ai besoin de motivation", "Motive-moi", "Donne-moi de l'inspiration",
+            "J'ai envie d'abandonner", "Je n'y arrive pas", "J'ai besoin d'encouragement",
+            "Dis-moi quelque chose d'inspirant", "J'ai besoin d'un coup de pouce",
+            "Je lutte", "Aide-moi à rester motivé"
+        ],
+        "responses": [
+            "Believe in yourself! You're capable of amazing things!",
+            "Every expert was once a beginner. Keep going!",
+            "The only way to fail is to stop trying. You've got this!",
+            "Success is not final, failure is not fatal. Keep pushing!",
+            "Crois en toi ! Tu es capable de choses incroyables !",
+            "Chaque expert a été débutant un jour. Continue !",
+            "La seule façon d'échouer c'est d'arrêter d'essayer. Tu y arriveras !",
+            "Le succès n'est pas final, l'échec n'est pas fatal. Continue à te battre !"
+        ],
+        "context": [""]
+    }
+]}
